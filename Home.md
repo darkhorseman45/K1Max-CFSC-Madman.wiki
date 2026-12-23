@@ -9,6 +9,9 @@ Tested and verified by the owner on his **2023 Creality K1 Max S11 with CFS-C an
 **Use at your own risk. Alliance Electronics is not responsible for bricked, destroyed, mutilated or damaged hardware or loss of data, to the extent permitted by applicable law.** [Full disclaimer](https://github.com/darkhorseman45/K1Max-CFSC-Madman/blob/main/DISCLAIMER.md) | [Validation](https://github.com/darkhorseman45/K1Max-CFSC-Madman/blob/main/VALIDATION.md)
 
 ## Installation
+- [RC5.4 release and ready-to-install USB image](https://github.com/darkhorseman45/K1Max-CFSC-Madman/releases/tag/RC5.4)
+- [USB installation (S12 board, July 2026 firmware base)](https://github.com/darkhorseman45/K1Max-CFSC-Madman/blob/main/wiki/USB-Installation.md)
+- [U26 Update Center instructions](https://github.com/darkhorseman45/K1Max-CFSC-Madman/blob/main/wiki/Update-Center.md): U26 recognizes RC5.4 and installs compatible updates directly from the Sick Fish Barracuda screen. The refreshed RC5.4 packages include U26, so a separate bootstrap is not required for new installations. Existing U26 installations do not need to reflash.
 - [Download releases](https://github.com/darkhorseman45/K1Max-CFSC-Madman/releases)
 - [Quick start](https://github.com/darkhorseman45/K1Max-CFSC-Madman/blob/main/QUICK-START.md)
 - [Installation modes](https://github.com/darkhorseman45/K1Max-CFSC-Madman/blob/main/wiki/Installation-Modes.md)
